@@ -1,6 +1,6 @@
 # The 3-Ingredient Home Recipe That Tastes Expensive
 
-> Brown butter + frozen peas + parmesan: fry peas in foaming butter till blistered, shower parmesan, serve over toast - tastes like a $28 bistro side.
+> Brown butter + frozen peas + parmesan: 90 seconds in foaming butter till peas blister, shower parmesan, pile on toast - tastes like a $28 bistro side.
 
 An entry for the make.fun bounty "The 3-Ingredient Home Recipe That Tastes Expensive". Three cheap ingredients, one pan of brown butter, and a $28 bistro side at home. Running `main.ts` with Node writes the line to `/output/entry.txt`.
 
